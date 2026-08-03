@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Ink Pen",
+    "category": "Stationary",
+    "price": 25,
+    "qty": 5,
+    "discount": 10
+  },
+  {
+    "id": 2,
+    "name": "Flatware",
+    "category": "Kitchenware",
+    "price": 120,
+    "qty": 3,
+    "discount": 20
+  },
+  {
+    "id": 3,
+    "name": "Electrical Services",
+    "category": "Appliance",
+    "price": 450,
+    "qty": 2,
+    "discount": 50
+  }
+]
